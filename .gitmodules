@@ -377,3 +377,6 @@
 [submodule "ses"]
 	path = ses
 	url = https://github.com/UCloudDoc-Team/ses.git
+[submodule "ame"]
+	path = ame
+	url = https://github.com/UCloudDoc-Team/ame.git
