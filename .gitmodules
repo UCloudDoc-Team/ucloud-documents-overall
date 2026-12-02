@@ -40,9 +40,6 @@
 [submodule "ufile"]
 	path = ufile
 	url = https://github.com/UCloudDoc-Team/ufile.git
-[submodule "uda"]
-	path = uda
-	url = https://github.com/UCloudDoc-Team/uda.git
 [submodule "ufs"]
 	path = ufs
 	url = https://github.com/UCloudDoc-Team/ufs.git
