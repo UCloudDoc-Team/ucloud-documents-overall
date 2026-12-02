@@ -211,9 +211,6 @@
 [submodule "usnap"]
 	path = usnap
 	url = https://github.com/UCloudDoc-Team/usnap.git
-[submodule "cloudshell"]
-	path = cloudshell
-	url = https://github.com/UCloudDoc-Team/cloudshell.git
 [submodule "usmc"]
 	path = usmc
 	url = https://github.com/UCloudDoc-Team/usmc.git
