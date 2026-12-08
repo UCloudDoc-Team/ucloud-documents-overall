@@ -1,8 +1,8 @@
 {
-    "repositorys": [
-        {
-            "type": "delete",
-            "repository": "inner-repository_uclouddocs"
-        }
-    ]
+  "repositorys": [
+    {
+      "type": "delete",
+      "repository": "inner-repository_uclouddocs"
+    }
+  ]
 }
