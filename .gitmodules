@@ -374,3 +374,15 @@
 [submodule "ame"]
 	path = ame
 	url = https://github.com/UCloudDoc-Team/ame.git
+[submodule "nacos"]
+	path = nacos
+	url = https://github.com/UCloudDoc-Team/nacos.git
+[submodule "starrocks"]
+	path = starrocks
+	url = https://github.com/UCloudDoc-Team/starrocks.git
+[submodule "rabbitmq"]
+	path = rabbitmq
+	url = https://github.com/UCloudDoc-Team/rabbitmq.git
+[submodule "flink"]
+	path = flink
+	url = https://github.com/UCloudDoc-Team/flink.git

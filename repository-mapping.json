@@ -52,5 +52,6 @@
 "uol":"/pathlive/README",
  "uphone_retail":"/uphone/README",
  "uphone":"/uphone-server/README",
- "vpc_uni":"/vpc/guide/uni"
+ "vpc_uni":"/vpc/guide/uni",
+ "uflink":"/flink/README"
 }
