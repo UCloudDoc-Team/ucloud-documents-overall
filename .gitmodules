@@ -280,9 +280,6 @@
 [submodule "crossborder"]
 	path = crossborder
 	url = https://github.com/UCloudDoc-Team/crossborder.git
-[submodule "urm"]
-	path = urm
-	url = https://github.com/UCloudDoc-Team/urm.git
 [submodule "trafficpackage"]
 	path = trafficpackage
 	url = https://github.com/UCloudDoc-Team/trafficpackage.git
