@@ -175,9 +175,6 @@
 [submodule "sla"]
 	path = sla
 	url = https://github.com/UCloudDoc-Team/sla.git
-[submodule "anycasteip"]
-	path = anycasteip
-	url = https://github.com/UCloudDoc-Team/anycasteip.git
 [submodule "tidb"]
 	path = tidb
 	url = https://github.com/UCloudDoc-Team/tidb.git
